@@ -1,0 +1,5 @@
+requests
+customtkinter
+keyring
+pillow
+pyinstaller
